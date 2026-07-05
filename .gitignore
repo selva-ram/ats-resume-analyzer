@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+backend/.env
+backend/test_output.pdf
+
+# Node
+node_modules/
+dist/
+.vite/
+frontend/dist/
+frontend/node_modules/
+frontend/.vite/
+
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# Gumroad packaging (local only)
+ATS-Resume-Optimizer.zip
+package_for_gumroad.ps1
